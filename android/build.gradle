@@ -19,7 +19,6 @@ buildscript {
 }
 
 apply plugin: "com.facebook.react.rootproject"
-
 tasks.register("startApi", Exec) {
     workingDir rootProject.projectDir
     def os = org.gradle.internal.os.OperatingSystem.current()
